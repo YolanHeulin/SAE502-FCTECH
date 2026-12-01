@@ -10,8 +10,8 @@ Notre client, KerLogis (logistique et transport, Brest / Lorient, bientôt Renne
 | --- | --- | --- |
 | Yolan | Sécurité plateforme / réseau, étude financière (R3–R4) | R0, R4 |
 | Melvin | Référent EBIOS RM | R3 |
-| Elouan | Référent technique (Proxmox, sauvegardes, supervision) | R2 |
-| Benjamin | Référent documentation, étude financière (R2) | R1 |
+| Benjamin | Référent technique (Proxmox, sauvegardes, supervision) | R2 |
+| Elouan | Référent documentation, étude financière (R2) | R1 |
 
 Le détail des rôles par release et la répartition des stories sont dans le [dossier de cadrage](docs/cadrage/dossier-cadrage-R0.md#0-léquipe-prestataire).
 
