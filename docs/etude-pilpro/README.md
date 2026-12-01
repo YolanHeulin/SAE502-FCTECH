@@ -4,9 +4,9 @@ Comparaison de deux scénarios pour la direction de KerLogis, avec recommandatio
 
 | Étape | Story | Release | Responsable |
 | --- | --- | --- | --- |
-| Inventaire et données de coûts | US-72 | R2 | Benjamin |
+| Inventaire et données de coûts | US-72 | R2 | Elouan |
 | Scénario 1 – modernisation sur site (cluster Proxmox, stockage, PBS, OPNsense) | US-73 | R3 | Yolan |
-| Scénario 2 – migration partielle ou totale vers un cloud public | US-74 | R3 | Benjamin |
+| Scénario 2 – migration partielle ou totale vers un cloud public | US-74 | R3 | Elouan |
 | Effet de l'ouverture de Rennes et des pics de saison | US-75 | R4 | Yolan |
 | Impacts organisationnels et risques des scénarios | US-76 | R4 | Melvin |
 | Recommandation à la direction | US-77 | R4 | Yolan |
