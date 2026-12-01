@@ -16,7 +16,7 @@ Usage :
 
 Le script :
   1. crée les étiquettes (classes de service, domaines, releases, bloqué, aléa) ;
-  2. crée une issue par story de backlog_v0.json (story, critères, dépendances) ;
+  2. crée une issue par story de backlog_v1.json (story, critères, dépendances) ;
   3. ajoute chaque issue au projet.
 
 À faire à la main ensuite dans GitHub Projects (non automatisable simplement) :
@@ -76,7 +76,7 @@ def main():
     repo, project = args
     owner = repo.split("/")[0]
     here = os.path.dirname(os.path.abspath(__file__))
-    stories = json.load(open(os.path.join(here, "..", "backlog", "backlog_v0.json"), encoding="utf-8"))
+    stories = json.load(open(os.path.join(here, "..", "backlog", "backlog_v1.json"), encoding="utf-8"))
 
     for name, color, desc in LABELS:
         run(["gh", "label", "create", name, "--repo", repo, "--color", color,
