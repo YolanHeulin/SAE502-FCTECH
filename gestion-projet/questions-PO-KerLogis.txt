@@ -1,10 +1,13 @@
 SAE 502 - KerLogis - Questions à poser au PO / à l'enseignant
 Équipe : Yolan, Melvin, Elouan, Benjamin - Parcours PilPro
-Version du 23/11/2026
+Version du 01/12/2026 (relue et triée par l'équipe)
+
+Légende : (*) = question prioritaire, posée à la séance du 01/12/2026
+Les numéros sont gardés tels quels pour rester alignés avec le Google Doc
+de l'équipe (des questions ont été supprimées, d'où les trous).
 
 Cocher [x] quand la réponse est obtenue, puis la noter dans le compte rendu
 (gestion-projet/comptes-rendus/) et mettre à jour le backlog si besoin.
-
 
 =====================================================================
 A. QUESTIONS AU PO EN TANT QUE CLIENT KERLOGIS (interview de cadrage)
@@ -20,7 +23,6 @@ Budget et décision
 Criticité des services (pour fixer RTO / RPO)
 [ ] 4. Quels services ne doivent jamais s'arrêter en haute saison ?
        (WMS, EDI, portail client, messagerie, fichiers...)
-[ ] 5. Pour chacun : combien d'heures d'arrêt sont tolérables ?
 [ ] 6. Pour chacun : combien de données peut-on perdre (1 h, 1 journée...) ?
 [ ] 7. Le WMS (Odoo 12 / PostgreSQL 10) est-il bien le service le plus critique ?
        (hypothèse H2, service pilote de notre MVP)
@@ -78,35 +80,35 @@ Validation de nos hypothèses (dossier de cadrage, section 1)
 [ ] 35. Le MVP proposé pour la R1 (WMS sur Proxmox + MFA admin + sauvegarde nocturne
         + restauration testée + ateliers EBIOS 1 et 2) vous convient-il ?
 
-
 =====================================================================
 B. QUESTIONS À L'ENSEIGNANT (organisation de la SAE)
 =====================================================================
 
 Calendrier et rituels
-[ ] 36. Quelle est la semaine S1 officielle ? (nous avons supposé la semaine du 23/11)
-[ ] 37. Quelles sont les dates exactes des 5 revues de release et de la restitution finale ?
-[ ] 38. Sur quels créneaux de l'emploi du temps se font les points quotidiens avec le PO ?
-[ ] 39. Faut-il une revue ou un point pendant les vacances de Noël ?
-[ ] 40. Le calendrier d'alternance est-il le même pour les quatre membres ?
+[ ] 37. (*) Quelles sont les dates exactes des 5 revues de release et de la restitution finale ?
 
 Ressources techniques
-[ ] 41. Quelles ressources de lab pouvons-nous obtenir (nombre de VM, vCPU, RAM, disque) ?
-[ ] 42. La virtualisation imbriquée (Proxmox dans une VM) est-elle possible ?
-[ ] 43. Pouvons-nous avoir plusieurs nœuds pour tester un cluster / la haute disponibilité ?
-[ ] 44. Quel accès réseau (VLAN isolé, sortie Internet, accès distant / VPN) ?
+[ ] 44. (*) Quel est le lien du Proxmox ?
+        (la réponse reste dans notre canal privé, jamais dans le dépôt)
+[ ] 41. (*) Quelles ressources de lab pouvons-nous obtenir (nombre de VM, vCPU, RAM, disque) ?
+[ ] 42. (*) La virtualisation imbriquée (Proxmox dans une VM) est-elle possible ?
+[ ] 43. (*) Pouvons-nous avoir plusieurs nœuds pour tester un cluster / la haute disponibilité ?
 [ ] 45. Sous quel délai les ressources sont-elles disponibles après la demande ?
 
 Livrables et évaluation
 [ ] 46. Y a-t-il un modèle imposé pour les livrables EBIOS (tableurs, échelles de gravité
         et de vraisemblance) ?
-[ ] 47. Où et sous quel format rendre les livrables (dépôt GitHub, Moodle, PDF) ?
-[ ] 48. Quel est le niveau de détail attendu pour l'étude financière PilPro
+[ ] 47. (*) Où et sous quel format rendre les livrables (dépôt GitHub, Moodle, PDF) ?
+[ ] 48. (*) Quel est le niveau de détail attendu pour l'étude financière PilPro
         (TCO sur combien d'années, nombre de fournisseurs cloud à comparer) ?
 [ ] 49. Comment est évaluée la part individuelle (historique du tableau, commits, oral) ?
-[ ] 50. Les diapositives de revue doivent-elles suivre un format particulier ?
 
 Outils
-[ ] 51. Quel est votre nom d'utilisateur GitHub, pour vous donner l'accès en lecture
+[ ] 51. (*) Quel est votre nom d'utilisateur GitHub, pour vous donner l'accès en lecture
         au tableau Kanban (projet privé) ?
-[ ] 52. Préférez-vous être contacté par mail ou par un autre canal ?
+
+=====================================================================
+Réponses obtenues (à compléter pendant / après l'entretien)
+=====================================================================
+Date :            Présents :
+N° | Réponse | Impact sur le backlog (US concernée)
