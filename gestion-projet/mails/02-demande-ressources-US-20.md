@@ -11,4 +11,4 @@ Pour réaliser la story US-20 « Lab Proxmox opérationnel », prérequis du MVP
 Besoin souhaité pour le [date, au plus tard le 07/12]. Sans ces ressources, la démonstration du MVP du 22/01 serait compromise ; notre plan de repli est un Proxmox imbriqué sur un poste de l'équipe, aux performances limitées.
 
 Cordialement,
-Yolan (coordinateur du flux), en copie Elouan (référent technique)
+Yolan (coordinateur du flux), en copie Benjamin (référent technique)
