@@ -243,36 +243,38 @@ Date de début (entrée en Analyse) et de fin (entrée en Terminé) sur chaque c
 
 ## 6. Plan de release et cadence
 
-Cinq releases de deux semaines, chacune close par une démo client ; le MVP est démontré le 18/12, avant les congés. Dates à caler sur l'emploi du temps de la SAE (planning visuel dans le [README](../../README.md#planning)).
+Cinq releases de deux semaines de cours, chacune close par une démo client. Le projet s'arrête pendant la période en entreprise (semaines 51 à 53 de 2026 et 1 à 2 de 2027, du 14/12 au 17/01) et reprend le 18/01 : la R1 est donc coupée en deux (S3 avant la pause, S4 après) et le MVP est démontré le 22/01. Restitution finale prévue le 05/03, date à confirmer avec le PO. Planning visuel dans le [README](../../README.md#planning).
 
 | Release | Objectif | Stories | Démo client |
 | --- | --- | --- | --- |
-| R0 – Cadrage (S1–S2) | Le PO valide notre compréhension, le MVP et le plan. | US-01 à US-05 | Story map, backlog et plan ; validation par mail |
-| R1 – Socle MVP (S3–S4) | Le WMS tourne sur Proxmox, est sauvegardé chaque nuit et sa restauration est prouvée. | US-20, 40, 21, 30, 31, 10, 11, 70 | Suppression puis restauration en direct de la VM WMS ; ateliers 1 et 2 |
-| R2 – Risques et sécurité (S5–S6) | Le réseau est cloisonné et chaque mesure est reliée à un scénario de risque. | US-41, 42, 24, 43, 12, 13, 33, 72 (+45) | Un poste invité ne voit plus les serveurs ; un scanner n'atteint que le WMS ; cartographie des risques |
-| R3 – Résilience et visibilité (S7–S8) | Une panne est détectée, rétablie et mesurée ; les deux scénarios financiers sont chiffrés. | US-50, 22, 32, 14, 60, 61, 73, 74 (+71) | Arrêt brutal d'un nœud : alerte, bascule, RTO/RPO mesurés ; plan de traitement |
-| R4 – Expertise et finalisation (S9–S10) | La direction reçoit une recommandation argumentée et un dossier complet. | US-75, 76, 77, 78, 79 | Restitution finale |
+| R0 – Cadrage (S1–S2, 23/11–04/12) | Le PO valide notre compréhension, le MVP et le plan. | US-01 à US-05 | Story map, backlog et plan ; validation par mail |
+| R1 – Socle MVP (S3 + S4, 07/12–11/12 et 18/01–22/01) | Le WMS tourne sur Proxmox, est sauvegardé chaque nuit et sa restauration est prouvée. | US-20, 40, 21, 30, 31, 10, 11, 70 | Suppression puis restauration en direct de la VM WMS ; ateliers 1 et 2 |
+| R2 – Risques et sécurité (S5–S6, 25/01–05/02) | Le réseau est cloisonné et chaque mesure est reliée à un scénario de risque. | US-41, 42, 24, 43, 12, 13, 33, 72 (+45) | Un poste invité ne voit plus les serveurs ; un scanner n'atteint que le WMS ; cartographie des risques |
+| R3 – Résilience et visibilité (S7–S8, 08/02–19/02) | Une panne est détectée, rétablie et mesurée ; les deux scénarios financiers sont chiffrés. | US-50, 22, 32, 14, 60, 61, 73, 74 (+71) | Arrêt brutal d'un nœud : alerte, bascule, RTO/RPO mesurés ; plan de traitement |
+| R4 – Expertise et finalisation (S9–S10, 22/02–05/03) | La direction reçoit une recommandation argumentée et un dossier complet. | US-75, 76, 77, 78, 79 | Restitution finale |
 
-### Capacité et lissage
+Pendant la pause, aucune story n'est planifiée. Tout ce qui demande du temps de calendrier est lancé avant : le lab, la VM du WMS et la sauvegarde nocturne sont installés en S3, si bien que les sauvegardes tournent pendant cinq semaines et fournissent des données de RPO réelles pour le test de restauration de S4.
 
-Hypothèse à corriger avec le calendrier d'alternance réel : blocs de deux semaines école / entreprise. Semaine école = 4 × 2,5 j = 10 jours-personnes ; semaine entreprise = 4 × 0,5 j = 2 j-p ; congés = 0.
+### Capacité réelle
 
-| Semaine | Dates | Période | Capacité réelle (j-p) | Capacité lissée (j-p) |
-| --- | --- | --- | --- | --- |
-| S1 | 23/11–27/11 | École | 10 | 6,8 |
-| S2 | 30/11–04/12 | École | 10 | 6,8 |
-| S3 | 07/12–11/12 | Entreprise | 2 | 6,8 |
-| S4 | 14/12–18/12 | Entreprise | 2 | 6,8 |
-| – | 21/12–01/01 | Congés | 0 | 0 |
-| S5 | 04/01–08/01 | École | 10 | 6,8 |
-| S6 | 11/01–15/01 | École | 10 | 6,8 |
-| S7 | 18/01–22/01 | Entreprise | 2 | 6,8 |
-| S8 | 25/01–29/01 | Entreprise | 2 | 6,8 |
-| S9 | 01/02–05/02 | École | 10 | 6,8 |
-| S10 | 08/02–12/02 | École | 10 | 6,8 |
-| **Total** | | | **68** | **68** |
+Les quatre membres ont le même calendrier : en entreprise les semaines 51, 52, 53 (2026), 1 et 2 (2027), en cours le reste du temps. Semaine de cours = 4 personnes × 2,5 jours SAE = 10 jours-personnes (j-p) ; semaine en entreprise = 0 (projet en pause). Hypothèse : aucune autre période en entreprise avant la restitution.
 
-Conséquence : US-20 et US-21 doivent être analysées et la demande de ressources envoyée dès S2, pour que la faible capacité de S3–S4 serve à réaliser et pas à attendre. Pendant les congés, aucune story n'est prévue ; le lab reste allumé et la sauvegarde nocturne tourne, ce qui donne des données de RPO réelles à la rentrée.
+| Semaine | Semaine ISO | Dates | Période | Release | Capacité (j-p) |
+| --- | --- | --- | --- | --- | --- |
+| S1 | 48 | 23/11–27/11 | Cours | R0 | 10 |
+| S2 | 49 | 30/11–04/12 | Cours | R0 | 10 |
+| S3 | 50 | 07/12–11/12 | Cours | R1 | 10 |
+| – | 51 à 2 | 14/12–17/01 | Entreprise (pause) | – | 0 |
+| S4 | 3 | 18/01–22/01 | Cours | R1 | 10 |
+| S5 | 4 | 25/01–29/01 | Cours | R2 | 10 |
+| S6 | 5 | 01/02–05/02 | Cours | R2 | 10 |
+| S7 | 6 | 08/02–12/02 | Cours | R3 | 10 |
+| S8 | 7 | 15/02–19/02 | Cours | R3 | 10 |
+| S9 | 8 | 22/02–26/02 | Cours | R4 | 10 |
+| S10 | 9 | 01/03–05/03 | Cours | R4 | 10 |
+| **Total** | | | | | **100** |
+
+La pause est sortie du calendrier de travail plutôt que lissée : les 100 j-p se répartissent sur 10 semaines de cours à 10 j-p chacune. Conséquence pratique : la demande de ressources pour le lab (US-20) part en S2, pour que S3 serve à installer Proxmox, migrer le WMS et lancer la sauvegarde nocturne avant la pause. Avant le 11/12, le coordinateur note sur le tableau l'état de chaque carte et ce qu'il faut faire à la reprise.
 
 ### Rituels
 
@@ -288,7 +290,7 @@ Conséquence : US-20 et US-21 doivent être analysées et la demande de ressourc
 | Risque | Probabilité | Impact | Parade |
 | --- | --- | --- | --- |
 | Ressources de lab obtenues tard | Moyenne | Bloque tout le MVP | Demande formelle dès S1 (US-20) ; plan B : Proxmox imbriqué sur un poste perso |
-| Faible capacité en période entreprise | Forte | Stories R1 et R3 en retard | Analyse et préparation en semaine école ; WIP strict ; stories « si capacité » sacrifiées en premier |
+| Pause de cinq semaines au milieu de la R1 | Certaine | Perte de rythme, lab ou accès perdus à la reprise, MVP en retard | Lab, VM et sauvegarde installés en S3 ; état du tableau et actions de reprise notés avant le 11/12 ; point d'équipe le 18/01 ; vérifier les accès au lab dès la reprise |
 | Le PO ne donne pas d'informations spontanément | Forte | Hypothèses fausses, étude financière fragile | Grille d'interview, CR validés par mail, hypothèses explicites dans chaque livrable |
 | Cartes d'aléas en cours de release | Certaine | Glissement d'une story | Classe Expedite, une seule à la fois ; annonce écrite au PO avec l'impact |
 | Haute disponibilité trop ambitieuse | Moyenne | Démo R3 ratée | Repli documenté : reprise depuis PBS sur un second nœud, RTO mesuré |
