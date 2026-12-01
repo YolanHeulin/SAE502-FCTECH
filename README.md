@@ -8,7 +8,7 @@ Notre client, KerLogis (logistique et transport, Brest / Lorient, bientôt Renne
 
 | Membre | Rôle principal | Coordination du flux |
 | --- | --- | --- |
-| Yolan | Sécurité plateforme / réseau, étude financière (R3–R4) | R0, R4 |
+| Yolan | Sécurité plateforme / réseau, étude financière (R3) | R0 |
 | Melvin | Référent EBIOS RM | R3 |
 | Benjamin | Référent technique (Proxmox, sauvegardes, supervision) | R2 |
 | Elouan | Référent documentation, étude financière (R2) | R1 |
@@ -27,25 +27,24 @@ gantt
     R1 Socle (MVP), S3          :r1a, 2026-12-07, 2026-12-11
     Pause entreprise (S51 à S2) :crit, p, 2026-12-14, 2027-01-17
     R1 Socle (MVP), S4          :r1b, 2027-01-18, 2027-01-22
-    R2 Risques et sécurité      :r2, 2027-01-25, 2027-02-05
-    R3 Résilience               :r3, 2027-02-08, 2027-02-19
-    R4 Expertise et final       :r4, 2027-02-22, 2027-03-05
+    R2 Sécuriser                :r2, 2027-01-25, 2027-01-29
+    R3 Prouver et décider       :r3, 2027-02-01, 2027-02-05
     section Démos client
     Revue R0                    :milestone, 2026-12-04, 0d
     Revue R1 (MVP)              :milestone, 2027-01-22, 0d
-    Revue R2                    :milestone, 2027-02-05, 0d
-    Revue R3                    :milestone, 2027-02-19, 0d
-    Restitution finale          :milestone, 2027-03-05, 0d
+    Revue R2                    :milestone, 2027-01-29, 0d
+    Revue R3                    :milestone, 2027-02-05, 0d
+    Restitution finale          :milestone, 2027-02-08, 0d
 ```
 
-Le projet est en pause pendant la période en entreprise (semaines 51 à 53 de 2026 et 1 à 2 de 2027) et reprend le 18/01. Date de restitution à confirmer avec le PO.
+Le projet est en pause pendant la période en entreprise (semaines 51 à 53 de 2026 et 1 à 2 de 2027) et reprend le 18/01. Restitution finale le lundi 08/02/2027 (dernière séance de SAE). Tous les livrables sont déposés dans ce dépôt.
 
 **MVP (R1)** : le WMS (Odoo + PostgreSQL) tourne sur Proxmox, l'administration se fait avec des comptes nominatifs + MFA, il est sauvegardé chaque nuit avec PBS et la restauration est testée et chronométrée. Ateliers EBIOS 1 et 2 livrés.
 
 ## Organisation du dépôt
 
 ```
-backlog/              Product Backlog versionné (v0 = R0), CSV + JSON
+backlog/              Product Backlog versionné (v0 = R0, v1 = 01/12), CSV + JSON
 docs/cadrage/         Analyse de la demande, parties prenantes, story map, DoD, Kanban, plan de release
 docs/ebios/           Ateliers EBIOS RM 1 à 5, tableau de risques, plan de traitement
 docs/technique/       Procédures (installation, restauration, exploitation) et schémas draw.io
