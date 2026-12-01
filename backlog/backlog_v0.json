@@ -29,7 +29,7 @@
   "Taille": "M",
   "Dépend de": "US-01",
   "Responsable": "Yolan",
-  "Relecteur": "Benjamin"
+  "Relecteur": "Elouan"
  },
  {
   "Rang": 3,
@@ -44,7 +44,7 @@
   "MoSCoW": "Must",
   "Taille": "S",
   "Dépend de": "",
-  "Responsable": "Elouan",
+  "Responsable": "Benjamin",
   "Relecteur": "Melvin"
  },
  {
@@ -60,7 +60,7 @@
   "MoSCoW": "Must",
   "Taille": "S",
   "Dépend de": "US-02",
-  "Responsable": "Benjamin",
+  "Responsable": "Elouan",
   "Relecteur": "Yolan"
  },
  {
@@ -92,7 +92,7 @@
   "MoSCoW": "Must",
   "Taille": "M",
   "Dépend de": "",
-  "Responsable": "Elouan",
+  "Responsable": "Benjamin",
   "Relecteur": "Melvin"
  },
  {
@@ -109,7 +109,7 @@
   "Taille": "S",
   "Dépend de": "US-20",
   "Responsable": "Yolan",
-  "Relecteur": "Elouan"
+  "Relecteur": "Benjamin"
  },
  {
   "Rang": 8,
@@ -124,8 +124,8 @@
   "MoSCoW": "Must",
   "Taille": "L",
   "Dépend de": "US-20",
-  "Responsable": "Elouan",
-  "Relecteur": "Benjamin"
+  "Responsable": "Benjamin",
+  "Relecteur": "Elouan"
  },
  {
   "Rang": 9,
@@ -141,7 +141,7 @@
   "Taille": "M",
   "Dépend de": "US-21",
   "Responsable": "Yolan",
-  "Relecteur": "Elouan"
+  "Relecteur": "Benjamin"
  },
  {
   "Rang": 10,
@@ -156,8 +156,8 @@
   "MoSCoW": "Must",
   "Taille": "M",
   "Dépend de": "US-30",
-  "Responsable": "Benjamin",
-  "Relecteur": "Elouan"
+  "Responsable": "Elouan",
+  "Relecteur": "Benjamin"
  },
  {
   "Rang": 11,
@@ -173,7 +173,7 @@
   "Taille": "M",
   "Dépend de": "",
   "Responsable": "Melvin",
-  "Relecteur": "Benjamin"
+  "Relecteur": "Elouan"
  },
  {
   "Rang": 12,
@@ -205,7 +205,7 @@
   "Taille": "S",
   "Dépend de": "US-31",
   "Responsable": "Yolan",
-  "Relecteur": "Benjamin"
+  "Relecteur": "Elouan"
  },
  {
   "Rang": 14,
@@ -221,7 +221,7 @@
   "Taille": "L",
   "Dépend de": "US-20",
   "Responsable": "Yolan",
-  "Relecteur": "Elouan"
+  "Relecteur": "Benjamin"
  },
  {
   "Rang": 15,
@@ -236,7 +236,7 @@
   "MoSCoW": "Must",
   "Taille": "M",
   "Dépend de": "US-41",
-  "Responsable": "Elouan",
+  "Responsable": "Benjamin",
   "Relecteur": "Yolan"
  },
  {
@@ -252,7 +252,7 @@
   "MoSCoW": "Must",
   "Taille": "M",
   "Dépend de": "US-41",
-  "Responsable": "Benjamin",
+  "Responsable": "Elouan",
   "Relecteur": "Melvin"
  },
  {
@@ -269,7 +269,7 @@
   "Taille": "M",
   "Dépend de": "US-11",
   "Responsable": "Melvin",
-  "Relecteur": "Benjamin"
+  "Relecteur": "Elouan"
  },
  {
   "Rang": 18,
@@ -285,7 +285,7 @@
   "Taille": "M",
   "Dépend de": "US-12",
   "Responsable": "Melvin",
-  "Relecteur": "Elouan"
+  "Relecteur": "Benjamin"
  },
  {
   "Rang": 19,
@@ -316,8 +316,8 @@
   "MoSCoW": "Should",
   "Taille": "S",
   "Dépend de": "US-30",
-  "Responsable": "Elouan",
-  "Relecteur": "Benjamin"
+  "Responsable": "Benjamin",
+  "Relecteur": "Elouan"
  },
  {
   "Rang": 21,
@@ -332,7 +332,7 @@
   "MoSCoW": "Must",
   "Taille": "M",
   "Dépend de": "US-01",
-  "Responsable": "Benjamin",
+  "Responsable": "Elouan",
   "Relecteur": "Yolan"
  },
  {
@@ -349,7 +349,7 @@
   "Taille": "S",
   "Dépend de": "",
   "Responsable": "Melvin",
-  "Relecteur": "Elouan"
+  "Relecteur": "Benjamin"
  },
  {
   "Rang": 23,
@@ -364,7 +364,7 @@
   "MoSCoW": "Must",
   "Taille": "M",
   "Dépend de": "US-21",
-  "Responsable": "Elouan",
+  "Responsable": "Benjamin",
   "Relecteur": "Melvin"
  },
  {
@@ -380,7 +380,7 @@
   "MoSCoW": "Should",
   "Taille": "L",
   "Dépend de": "US-21",
-  "Responsable": "Elouan",
+  "Responsable": "Benjamin",
   "Relecteur": "Melvin"
  },
  {
@@ -397,7 +397,7 @@
   "Taille": "M",
   "Dépend de": "US-31",
   "Responsable": "Melvin",
-  "Relecteur": "Elouan"
+  "Relecteur": "Benjamin"
  },
  {
   "Rang": 26,
@@ -413,7 +413,7 @@
   "Taille": "M",
   "Dépend de": "US-13",
   "Responsable": "Melvin",
-  "Relecteur": "Benjamin"
+  "Relecteur": "Elouan"
  },
  {
   "Rang": 27,
@@ -429,7 +429,7 @@
   "Taille": "M",
   "Dépend de": "US-30",
   "Responsable": "Yolan",
-  "Relecteur": "Elouan"
+  "Relecteur": "Benjamin"
  },
  {
   "Rang": 28,
@@ -444,7 +444,7 @@
   "MoSCoW": "Must",
   "Taille": "M",
   "Dépend de": "US-60",
-  "Responsable": "Benjamin",
+  "Responsable": "Elouan",
   "Relecteur": "Melvin"
  },
  {
@@ -461,7 +461,7 @@
   "Taille": "L",
   "Dépend de": "US-72",
   "Responsable": "Yolan",
-  "Relecteur": "Benjamin"
+  "Relecteur": "Elouan"
  },
  {
   "Rang": 30,
@@ -476,7 +476,7 @@
   "MoSCoW": "Must",
   "Taille": "L",
   "Dépend de": "US-72",
-  "Responsable": "Benjamin",
+  "Responsable": "Elouan",
   "Relecteur": "Yolan"
  },
  {
@@ -492,7 +492,7 @@
   "MoSCoW": "Should",
   "Taille": "M",
   "Dépend de": "US-70",
-  "Responsable": "Benjamin",
+  "Responsable": "Elouan",
   "Relecteur": "Melvin"
  },
  {
@@ -509,7 +509,7 @@
   "Taille": "M",
   "Dépend de": "US-73,US-74",
   "Responsable": "Yolan",
-  "Relecteur": "Benjamin"
+  "Relecteur": "Elouan"
  },
  {
   "Rang": 33,
@@ -556,8 +556,8 @@
   "MoSCoW": "Must",
   "Taille": "M",
   "Dépend de": "",
-  "Responsable": "Benjamin",
-  "Relecteur": "Elouan"
+  "Responsable": "Elouan",
+  "Relecteur": "Benjamin"
  },
  {
   "Rang": 36,
@@ -572,7 +572,7 @@
   "MoSCoW": "Must",
   "Taille": "M",
   "Dépend de": "US-77,US-78",
-  "Responsable": "Benjamin",
+  "Responsable": "Elouan",
   "Relecteur": "Yolan"
  }
 ]
