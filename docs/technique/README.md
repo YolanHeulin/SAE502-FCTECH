@@ -1,6 +1,6 @@
 # Documentation technique
 
-Référent : Elouan (Yolan en R2).
+Référent : Benjamin (Yolan en R2).
 
 ## Procédures prévues
 
