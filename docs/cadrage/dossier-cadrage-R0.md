@@ -12,19 +12,19 @@ Ce dossier constitue la Release 0 (S1–S2) : il traduit la demande de KerLogis 
 
 | Responsabilité | R0 | R1 | R2 | R3 | R4 | Missions |
 | --- | --- | --- | --- | --- | --- | --- |
-| Coordinateur du flux | Yolan | Benjamin | Elouan | Melvin | Yolan | Tableau à jour, respect du WIP, animation des points avec le PO, mails client, indicateurs, release note (US-05) |
+| Coordinateur du flux | Yolan | Elouan | Benjamin | Melvin | Yolan | Tableau à jour, respect du WIP, animation des points avec le PO, mails client, indicateurs, release note (US-05) |
 | Référent EBIOS | Melvin | Melvin | Melvin | Melvin | Melvin | Ateliers 1 à 5, cohérence risques ↔ mesures ↔ backlog |
-| Référent technique | Elouan | Elouan | Yolan | Elouan | Elouan | Plateforme Proxmox, demandes de ressources, procédures |
-| Référent documentation | Benjamin | Yolan | Benjamin | Benjamin | Benjamin | Journal de bord, versionnage du backlog, dossier final |
-| Référent étude financière (PilPro) | – | – | Benjamin | Yolan | Yolan | Données de coûts, scénarios, recommandation |
+| Référent technique | Benjamin | Benjamin | Yolan | Benjamin | Benjamin | Plateforme Proxmox, demandes de ressources, procédures |
+| Référent documentation | Elouan | Yolan | Elouan | Elouan | Elouan | Journal de bord, versionnage du backlog, dossier final |
+| Référent étude financière (PilPro) | – | – | Elouan | Yolan | Yolan | Données de coûts, scénarios, recommandation |
 
-**Logique de la répartition :** les référents EBIOS (Melvin) et technique (Elouan) restent stables pour garder la continuité d'expertise ; la coordination tourne à chaque release pour que chacun soit face au PO au moins une fois. À chaque release, chaque membre tient au moins un rôle. Yolan reprend la technique en R2 pendant qu'Elouan coordonne, et l'étude financière passe de Benjamin (collecte des données) à Yolan (chiffrage et recommandation).
+**Logique de la répartition :** les référents EBIOS (Melvin) et technique (Benjamin) restent stables pour garder la continuité d'expertise ; la coordination tourne à chaque release pour que chacun soit face au PO au moins une fois. À chaque release, chaque membre tient au moins un rôle. Yolan reprend la technique en R2 pendant que Benjamin coordonne, et l'étude financière passe d'Elouan (collecte des données) à Yolan (chiffrage et recommandation).
 
 ### Répartition des stories (responsable)
 
 Chaque story a un responsable et un relecteur différent (Definition of Done) ; le détail est dans [`backlog/backlog_v0.csv`](../../backlog/backlog_v0.csv). Les stories marquées * sont « si capacité ».
 
-| Release | Yolan | Melvin | Elouan | Benjamin |
+| Release | Yolan | Melvin | Benjamin | Elouan |
 | --- | --- | --- | --- | --- |
 | R0 | **Coordination** · US-02 Story map et backlog | US-01 Analyse de la demande | US-03 Tableau Kanban GitHub | US-04 Plan de release |
 | R1 | US-40 Comptes admin + MFA · US-30 Sauvegarde PBS · US-70 Dossier de preuves | US-10 Atelier 1 · US-11 Atelier 2 | US-20 Lab Proxmox · US-21 Migration du WMS | **Coordination** · US-31 Test de restauration |
@@ -35,7 +35,7 @@ Chaque story a un responsable et un relecteur différent (Definition of Done) ; 
 **Règles d'équipe :**
 
 - Une personne a au plus une carte en En cours ; quand sa carte est en À vérifier, elle relit celle d'un autre avant d'en démarrer une nouvelle.
-- Le test de restauration (US-31) est fait par Benjamin et non par Elouan, qui a construit la plateforme : c'est la preuve que la procédure fonctionne sans son auteur.
+- Le test de restauration (US-31) est fait par Elouan et non par Benjamin, qui a construit la plateforme : c'est la preuve que la procédure fonctionne sans son auteur.
 - Les relectures sont équilibrées : 10 par personne sur l'ensemble du projet.
 - Le coordinateur garde moins de stories dans sa release : la coordination, les mails et les indicateurs comptent comme une charge.
 - Toute réaffectation en cours de release est notée dans le journal de bord et sur la carte.
