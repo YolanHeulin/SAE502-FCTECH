@@ -23,21 +23,22 @@ gantt
     dateFormat YYYY-MM-DD
     axisFormat %d/%m
     section Releases
-    R0 Cadrage                 :r0, 2026-11-23, 2026-12-04
-    R1 Socle (MVP)             :r1, 2026-12-07, 2026-12-18
-    Congés                     :crit, c, 2026-12-21, 2027-01-01
-    R2 Risques et sécurité     :r2, 2027-01-04, 2027-01-15
-    R3 Résilience              :r3, 2027-01-18, 2027-01-29
-    R4 Expertise et final      :r4, 2027-02-01, 2027-02-12
+    R0 Cadrage                  :r0, 2026-11-23, 2026-12-04
+    R1 Socle (MVP), S3          :r1a, 2026-12-07, 2026-12-11
+    Pause entreprise (S51 à S2) :crit, p, 2026-12-14, 2027-01-17
+    R1 Socle (MVP), S4          :r1b, 2027-01-18, 2027-01-22
+    R2 Risques et sécurité      :r2, 2027-01-25, 2027-02-05
+    R3 Résilience               :r3, 2027-02-08, 2027-02-19
+    R4 Expertise et final       :r4, 2027-02-22, 2027-03-05
     section Démos client
-    Revue R0                   :milestone, 2026-12-04, 0d
-    Revue R1 (MVP)             :milestone, 2026-12-18, 0d
-    Revue R2                   :milestone, 2027-01-15, 0d
-    Revue R3                   :milestone, 2027-01-29, 0d
-    Restitution finale         :milestone, 2027-02-12, 0d
+    Revue R0                    :milestone, 2026-12-04, 0d
+    Revue R1 (MVP)              :milestone, 2027-01-22, 0d
+    Revue R2                    :milestone, 2027-02-05, 0d
+    Revue R3                    :milestone, 2027-02-19, 0d
+    Restitution finale          :milestone, 2027-03-05, 0d
 ```
 
-Dates provisoires, à recaler sur l'emploi du temps.
+Le projet est en pause pendant la période en entreprise (semaines 51 à 53 de 2026 et 1 à 2 de 2027) et reprend le 18/01. Date de restitution à confirmer avec le PO.
 
 **MVP (R1)** : le WMS (Odoo + PostgreSQL) tourne sur Proxmox, l'administration se fait avec des comptes nominatifs + MFA, il est sauvegardé chaque nuit avec PBS et la restauration est testée et chronométrée. Ateliers EBIOS 1 et 2 livrés.
 
