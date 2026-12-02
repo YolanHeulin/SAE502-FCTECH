@@ -5,7 +5,7 @@ Décisions importantes et arbitrages de l'équipe. Une ligne par décision, la p
 | Date | Auteur | Décision ou arbitrage | Justification |
 | --- | --- | --- | --- |
 | 23/11 | Yolan | Répartition des quatre responsabilités, coordination tournante par release | Exigence §2.3 du cahier des charges ; chacun passe au moins une fois face au PO |
-| 23/11 | Yolan | WIP En cours = 3, À vérifier = 2 | 4 personnes ; éviter les cartes « presque finies » |
+| 23/11 | Yolan | WIP En cours = 3 | 4 personnes ; éviter les cartes « presque finies » |
 | 23/11 | Elouan | Service pilote du MVP = WMS (Odoo + PostgreSQL) | Service le plus critique pour l'activité 24 h/24 (hypothèse H2, à valider avec le PO) |
 | 23/11 | Yolan, Melvin, Elouan, Benjamin | MFA admin incluse dans le MVP | Un MVP doit rester sûr ; exigence probable de l'assureur |
 | 23/11 | Yolan, Melvin, Elouan, Benjamin | Collecte des données de coûts dès R2 (et non R4) | L'étude financière est le cœur du parcours PilPro et dépend des réponses du PO |
